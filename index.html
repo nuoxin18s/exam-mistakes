@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>初三直升考试 · 错题与知识点档案</title>
+<meta name="description" content="按学科分组管理初三上册期末直升考试的作业、试卷错题与知识点，支持按状态、错因、掌握度筛选。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="brand-mark">错题档案</span>
+      <span class="brand-sub">Grade 9 · Direct Entry</span>
+    </div>
+    <nav class="header-nav" aria-label="站点导航">
+      <a href="index.html" aria-current="page">首页</a>
+      <a href="knowledge.html">知识点库</a>
+      <a href="data.json">data.json</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <section class="hero">
+      <div class="hero-kicker">初三上 · 期末直升考试 · 错题台账</div>
+      <h1>每一道错题，都要钉在它<em>对应的知识点</em>上。</h1>
+      <p class="hero-lede">
+        学科 → 作业／试卷 → 大题 → 题型分组 → 小题，逐层可查；知识点在学科内全局去重，
+        题目只通过 <code>kpId</code> 关联。判定状态、错因标签、掌握度 0—5 全部落库，
+        可搜索、可筛选、可逐题回看原答与改错。
+      </p>
+      <div class="stat-row" id="statRow"></div>
+    </section>
+
+    <section class="console" aria-label="搜索与筛选">
+      <div class="console-top">
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <span class="sr-only" hidden>搜索</span>
+          <input id="searchInput" type="search" autocomplete="off" spellcheck="false"
+                 placeholder="搜索题号、题干关键词、知识点名称…" aria-label="搜索题号、题干关键词、知识点名称">
+          <span class="search-hint">按 / 聚焦</span>
+        </label>
+        <button class="console-reset" type="button" id="resetBtn">清除筛选</button>
+      </div>
+      <div class="filter-grid">
+        <div class="filter-cell">
+          <span class="filter-label">判定状态</span>
+          <div class="chip-set" id="filterStatus"></div>
+        </div>
+        <div class="filter-cell">
+          <span class="filter-label">错因标签</span>
+          <div class="chip-set" id="filterCause"></div>
+        </div>
+        <div class="filter-cell">
+          <span class="filter-label">掌握度</span>
+          <div class="chip-set" id="filterMastery"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="search-state" id="searchState" data-open="false" aria-live="polite"></div>
+
+    <section class="subject-list" id="subjectList" aria-label="学科列表"></section>
+    <section class="subject-list" id="resultList" aria-label="检索结果" hidden></section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>静态站点 · 无框架 · 无外部依赖</span>
+    <span class="sep"></span>
+    <span>数据源：<code>data.js</code> 或 <code>data.json</code></span>
+    <span>本地打开请用 <code>python3 -m http.server</code></span>
+  </div>
+</footer>
+
+<noscript>
+  <div class="wrap">
+    <div class="empty"><b>需要启用 JavaScript</b>本站在浏览器内读取 data.json 并渲染，请开启脚本后重试。</div>
+  </div>
+</noscript>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

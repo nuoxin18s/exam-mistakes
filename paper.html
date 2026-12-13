@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>作业 / 试卷详情 · 错题档案</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="paper">
+
+<a class="skip" href="#doc">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="brand-mark">错题档案</span>
+      <span class="brand-sub">Paper Detail</span>
+    </div>
+    <nav class="header-nav" aria-label="站点导航">
+      <a href="index.html">首页</a>
+      <a href="knowledge.html">知识点库</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <div class="wrap" id="doc">
+    <div class="empty"><b>正在读取材料…</b>若长时间无内容，请检查 data.js 是否存在。</div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>地址栏支持 <code>paper.html?id=paperId&amp;questionId=q01#q01</code> 直定位到单题</span>
+  </div>
+</footer>
+
+<noscript>
+  <div class="wrap">
+    <div class="empty"><b>需要启用 JavaScript</b>本页在浏览器内解析 URL 参数并渲染题目内容。</div>
+  </div>
+</noscript>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
