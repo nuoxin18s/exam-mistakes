@@ -1031,3 +1031,80 @@
     boot();
   }
 })();
+
+/* ===== 原卷页图增强：把含图的题目对照到试卷原图 ===== */
+(function () {
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function currentPaper() {
+    var d = window.EXAM_DATA;
+    if (!d || !d.subjects) return null;
+    var pid = '';
+    try { pid = new URLSearchParams(location.search).get('id') || ''; } catch (e) { pid = ''; }
+    if (!pid) return null;
+    for (var i = 0; i < d.subjects.length; i++) {
+      var ps = d.subjects[i].papers || [];
+      for (var j = 0; j < ps.length; j++) { if (ps[j].paperId === pid) return ps[j]; }
+    }
+    return null;
+  }
+  function deckHtml(p) {
+    if (!p || !p.pages || !p.pages.length) return '';
+    var thumbs = p.pages.map(function (pg) {
+      return '<figure class="scan-item">' +
+        '<a class="scan-link" href="' + pg.img + '" target="_blank" rel="noopener">' +
+        '<img loading="lazy" src="' + pg.img + '" alt="' + esc((p.name || '') + ' ' + pg.label + ' 原卷扫描') + '"></a>' +
+        '<figcaption>' + esc(pg.label) + ' · ' + esc(pg.file) + '<span>点击放大</span></figcaption>' +
+        '</figure>';
+    }).join('');
+    return '<section class="scan-deck" id="paper-pages">' +
+      '<div class="scan-head"><h2>原卷页图 <span>SCAN</span></h2>' +
+      '<p>题干里“如图所示”的电路图、I-U 图像、表格都在这几张原卷照片中；点开可放大核对，带图题的判定以原卷红笔批改与老师讲评为准。</p></div>' +
+      '<div class="scan-grid">' + thumbs + '</div></section>';
+  }
+  var inserted = false;
+  function patchCards(host) {
+    var cards = host.querySelectorAll('.q-card');
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      if (c.querySelector('.q-scan-btn')) continue;
+      var a = document.createElement('a');
+      a.className = 'q-scan-btn';
+      a.href = '#paper-pages';
+      a.textContent = '查看原卷页图 · 核对本题图像';
+      var target = c.querySelector('.q-foot') || c;
+      target.appendChild(a);
+    }
+  }
+  function enhance() {
+    var host = document.getElementById('doc');
+    if (!host) return;
+    if (!inserted) {
+      var p = currentPaper();
+      if (p) {
+        var html = deckHtml(p);
+        if (html) {
+          var wrap = document.createElement('div');
+          wrap.innerHTML = html;
+          var deck = wrap.firstElementChild;
+          if (deck) { host.insertBefore(deck, host.firstChild); inserted = true; }
+        }
+      }
+    }
+    patchCards(host);
+  }
+  function start() {
+    enhance();
+    var host = document.getElementById('doc');
+    if (host && window.MutationObserver) {
+      new MutationObserver(function () { enhance(); }).observe(host, { childList: true, subtree: true });
+    }
+    var n = 0;
+    var t = setInterval(function () { enhance(); if (++n > 30) clearInterval(t); }, 200);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();

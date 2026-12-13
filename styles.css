@@ -1265,3 +1265,19 @@ a.kp-name:hover { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
 }
+
+/* ===== 原卷页图 ===== */
+.scan-deck{margin:0 0 28px;padding:20px 20px 8px;border:1px solid var(--line,#e3e0d8);border-radius:14px;background:#fbfaf6}
+.scan-head h2{margin:0 0 6px;font-size:18px;letter-spacing:.5px;display:flex;align-items:baseline;gap:10px}
+.scan-head h2 span{font-size:11px;letter-spacing:2px;color:#9a9484;font-weight:400}
+.scan-head p{margin:0 0 16px;color:#6d6759;font-size:13px;line-height:1.7}
+.scan-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;margin-bottom:14px}
+.scan-item{margin:0}
+.scan-link{display:block;border:1px solid var(--line,#e3e0d8);border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06);transition:transform .15s ease,box-shadow .15s ease}
+.scan-link:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.scan-link img{display:block;width:100%;height:auto}
+.scan-item figcaption{margin-top:8px;font-size:12px;color:#6d6759;display:flex;justify-content:space-between;gap:8px}
+.scan-item figcaption span{color:#a8a196}
+.q-scan-btn{display:inline-block;margin-top:12px;padding:6px 12px;border:1px dashed #c9c3b4;border-radius:999px;font-size:12px;color:#6d6759;text-decoration:none;background:#fbfaf6}
+.q-scan-btn:hover{border-color:#8b8474;color:#3d3a33;background:#f4f2ec}
+@media (max-width:640px){.scan-grid{grid-template-columns:repeat(2,1fr);gap:10px}.scan-deck{padding:14px 14px 4px}}
