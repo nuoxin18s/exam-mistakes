@@ -131,7 +131,24 @@
                 "full": 2,
                 "got": 2
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/hw02-q01.jpg",
+              "figurePage": "assets/pages/IMG_2470.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.164,
+                "y1": 0.32667
+              },
+              "figureSize": [
+                514,
+                244
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q02",
@@ -172,7 +189,24 @@
                 "full": 2,
                 "got": 2
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/hw02-q02.jpg",
+              "figurePage": "assets/pages/IMG_2470.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.30667,
+                "y1": 0.50533
+              },
+              "figureSize": [
+                514,
+                298
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q03",
@@ -212,7 +246,24 @@
                 "full": 2,
                 "got": 2
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/hw02-q03.jpg",
+              "figurePage": "assets/pages/IMG_2470.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.48533,
+                "y1": 0.69467
+              },
+              "figureSize": [
+                514,
+                314
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q04",
@@ -253,7 +304,24 @@
                 "full": 2,
                 "got": 2
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/hw02-q04.jpg",
+              "figurePage": "assets/pages/IMG_2470.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.67467,
+                "y1": 0.92333
+              },
+              "figureSize": [
+                514,
+                373
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q05",
@@ -297,7 +365,24 @@
                 "got": 0
               },
               "needsConfirm": true,
-              "markNote": "红笔批改符号在两次识别中不一致（一次✓、一次×），需看原卷确认"
+              "markNote": "红笔批改符号在两次识别中不一致（一次✓、一次×），需看原卷确认",
+              "figure": "assets/questions/hw02-q05.jpg",
+              "figurePage": "assets/pages/IMG_2470.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.18467,
+                "y1": 0.49667
+              },
+              "figureSize": [
+                617,
+                468
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q06",
@@ -337,7 +422,24 @@
                 "full": 2,
                 "got": 2
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/hw02-q06.jpg",
+              "figurePage": "assets/pages/IMG_2470.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.47667,
+                "y1": 0.71067
+              },
+              "figureSize": [
+                617,
+                351
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q07",
@@ -379,7 +481,24 @@
                 "got": 2
               },
               "needsConfirm": true,
-              "markNote": "选项为图示/未识别，标准答案字母按红笔结果记录"
+              "markNote": "选项为图示/未识别，标准答案字母按红笔结果记录",
+              "figure": "assets/questions/hw02-q07.jpg",
+              "figurePage": "assets/pages/IMG_2470.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.69067,
+                "y1": 0.95867
+              },
+              "figureSize": [
+                617,
+                402
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q08",
@@ -419,7 +538,24 @@
                 "full": 2,
                 "got": 2
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/hw02-q08.jpg",
+              "figurePage": "assets/pages/IMG_2471.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.08933,
+                "y1": 0.288
+              },
+              "figureSize": [
+                514,
+                298
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q09",
@@ -460,7 +596,24 @@
                 "got": 2
               },
               "needsConfirm": true,
-              "markNote": "选项原文未识别，标准答案按红笔结果记录"
+              "markNote": "选项原文未识别，标准答案按红笔结果记录",
+              "figure": "assets/questions/hw02-q09.jpg",
+              "figurePage": "assets/pages/IMG_2471.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.268,
+                "y1": 0.52667
+              },
+              "figureSize": [
+                514,
+                388
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q10",
@@ -503,7 +656,24 @@
                 "got": 1.5
               },
               "needsConfirm": true,
-              "markNote": "正确选项为图示，需看原卷核对；红笔为“半对”"
+              "markNote": "正确选项为图示，需看原卷核对；红笔为“半对”",
+              "figure": "assets/questions/hw02-q10.jpg",
+              "figurePage": "assets/pages/IMG_2471.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.50667,
+                "y1": 0.728
+              },
+              "figureSize": [
+                514,
+                332
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q11",
@@ -539,7 +709,24 @@
                 "full": 2,
                 "got": 2
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/hw02-q11.jpg",
+              "figurePage": "assets/pages/IMG_2471.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.708,
+                "y1": 0.95467
+              },
+              "figureSize": [
+                514,
+                370
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q12",
@@ -575,7 +762,24 @@
                 "full": 2,
                 "got": 2
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/hw02-q12.jpg",
+              "figurePage": "assets/pages/IMG_2471.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.16267,
+                "y1": 0.41267
+              },
+              "figureSize": [
+                617,
+                375
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q13",
@@ -615,7 +819,24 @@
                 "got": 0
               },
               "needsConfirm": true,
-              "markNote": "红笔判错；正确读数据图像，需看原卷核对具体数值"
+              "markNote": "红笔判错；正确读数据图像，需看原卷核对具体数值",
+              "figure": "assets/questions/hw02-q13.jpg",
+              "figurePage": "assets/pages/IMG_2471.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.39267,
+                "y1": 0.63133
+              },
+              "figureSize": [
+                617,
+                358
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-hw02-q14",
@@ -654,7 +875,24 @@
                 "got": 1.5
               },
               "needsConfirm": false,
-              "markNote": "前两空正确，末空比值方向写反（1:4）"
+              "markNote": "前两空正确，末空比值方向写反（1:4）",
+              "figure": "assets/questions/hw02-q14.jpg",
+              "figurePage": "assets/pages/IMG_2471.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.61133,
+                "y1": 0.86067
+              },
+              "figureSize": [
+                617,
+                374
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             }
           ],
           "summary": {
@@ -838,7 +1076,24 @@
                 "got": 4
               },
               "needsConfirm": false,
-              "markNote": "红笔 √、√、半对（第三空 P_L 未完全对）"
+              "markNote": "红笔 √、√、半对（第三空 P_L 未完全对）",
+              "figure": "assets/questions/spec23-q01.jpg",
+              "figurePage": "assets/pages/IMG_2472.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.14,
+                "y1": 0.39
+              },
+              "figureSize": [
+                514,
+                375
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q02",
@@ -877,7 +1132,24 @@
                 "got": 3
               },
               "needsConfirm": false,
-              "markNote": "红笔 √、半对"
+              "markNote": "红笔 √、半对",
+              "figure": "assets/questions/spec23-q02.jpg",
+              "figurePage": "assets/pages/IMG_2472.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.37,
+                "y1": 0.622
+              },
+              "figureSize": [
+                514,
+                378
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q03",
@@ -913,7 +1185,24 @@
                 "full": 3,
                 "got": 3
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/spec23-q03.jpg",
+              "figurePage": "assets/pages/IMG_2472.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.602,
+                "y1": 0.884
+              },
+              "figureSize": [
+                514,
+                423
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q04",
@@ -953,7 +1242,24 @@
                 "got": 0
               },
               "needsConfirm": false,
-              "markNote": "两空均判 ×"
+              "markNote": "两空均判 ×",
+              "figure": "assets/questions/spec23-q04.jpg",
+              "figurePage": "assets/pages/IMG_2472.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.864,
+                "y1": 0.92467
+              },
+              "figureSize": [
+                514,
+                91
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q05",
@@ -995,7 +1301,24 @@
                 "got": 3
               },
               "needsConfirm": true,
-              "markNote": "选项原文未识别，标准答案按红笔结果记录"
+              "markNote": "选项原文未识别，标准答案按红笔结果记录",
+              "figure": "assets/questions/spec23-q05.jpg",
+              "figurePage": "assets/pages/IMG_2472.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.31133,
+                "y1": 0.61
+              },
+              "figureSize": [
+                617,
+                448
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q06",
@@ -1037,7 +1360,24 @@
                 "got": 3
               },
               "needsConfirm": true,
-              "markNote": "选项原文未识别，按红笔记录为 B 正确"
+              "markNote": "选项原文未识别，按红笔记录为 B 正确",
+              "figure": "assets/questions/spec23-q06.jpg",
+              "figurePage": "assets/pages/IMG_2472.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.59,
+                "y1": 0.96933
+              },
+              "figureSize": [
+                617,
+                569
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q07",
@@ -1077,7 +1417,24 @@
                 "got": 4
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别；第三空学生填 45Ω，按计算应为 15Ω"
+              "markNote": "红笔批改未识别；第三空学生填 45Ω，按计算应为 15Ω",
+              "figure": "assets/questions/spec23-q07.jpg",
+              "figurePage": "assets/pages/IMG_2473.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.132,
+                "y1": 0.40933
+              },
+              "figureSize": [
+                514,
+                416
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q08",
@@ -1115,7 +1472,24 @@
                 "got": 6
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别，按计算判定为正确"
+              "markNote": "红笔批改未识别，按计算判定为正确",
+              "figure": "assets/questions/spec23-q08.jpg",
+              "figurePage": "assets/pages/IMG_2473.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.38933,
+                "y1": 0.72667
+              },
+              "figureSize": [
+                514,
+                506
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q09",
@@ -1153,7 +1527,24 @@
                 "got": 9
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别"
+              "markNote": "红笔批改未识别",
+              "figure": "assets/questions/spec23-q09.jpg",
+              "figurePage": "assets/pages/IMG_2473.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.70667,
+                "y1": 0.942
+              },
+              "figureSize": [
+                514,
+                353
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q10",
@@ -1195,7 +1586,24 @@
                 "got": 0
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别，需核对图乙读数"
+              "markNote": "红笔批改未识别，需核对图乙读数",
+              "figure": "assets/questions/spec23-q10.jpg",
+              "figurePage": "assets/pages/IMG_2473.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.17133,
+                "y1": 0.504
+              },
+              "figureSize": [
+                617,
+                499
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec23-q11",
@@ -1237,7 +1645,24 @@
                 "got": 0
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别"
+              "markNote": "红笔批改未识别",
+              "figure": "assets/questions/spec23-q11.jpg",
+              "figurePage": "assets/pages/IMG_2473.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.484,
+                "y1": 0.94867
+              },
+              "figureSize": [
+                617,
+                697
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             }
           ],
           "summary": {
@@ -1407,7 +1832,24 @@
                 "got": 18
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别；学生填最小电流 0.25A、最小功率 2.25W，按计算应为 0.28A、2.53W"
+              "markNote": "红笔批改未识别；学生填最小电流 0.25A、最小功率 2.25W，按计算应为 0.28A、2.53W",
+              "figure": "assets/questions/spec04-q01.jpg",
+              "figurePage": "assets/pages/IMG_2474.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.166,
+                "y1": 0.5
+              },
+              "figureSize": [
+                514,
+                501
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec04-q02",
@@ -1445,7 +1887,24 @@
                 "got": 6
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别，按计算判定"
+              "markNote": "红笔批改未识别，按计算判定",
+              "figure": "assets/questions/spec04-q02.jpg",
+              "figurePage": "assets/pages/IMG_2474.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.48,
+                "y1": 0.90267
+              },
+              "figureSize": [
+                514,
+                634
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec04-q03",
@@ -1485,7 +1944,24 @@
                 "got": 2
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别；学生答案含糊（0.6/0.5 与 30～7W），需看原卷"
+              "markNote": "红笔批改未识别；学生答案含糊（0.6/0.5 与 30～7W），需看原卷",
+              "figure": "assets/questions/spec04-q03.jpg",
+              "figurePage": "assets/pages/IMG_2474.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.13467,
+                "y1": 0.34267
+              },
+              "figureSize": [
+                617,
+                312
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec04-q04",
@@ -1524,7 +2000,24 @@
                 "got": 6
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别；学生填最小电流 0.2A、最小功率 1.2W，与计算不符"
+              "markNote": "红笔批改未识别；学生填最小电流 0.2A、最小功率 1.2W，与计算不符",
+              "figure": "assets/questions/spec04-q04.jpg",
+              "figurePage": "assets/pages/IMG_2474.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.32267,
+                "y1": 0.58467
+              },
+              "figureSize": [
+                617,
+                393
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec04-q05",
@@ -1562,7 +2055,24 @@
                 "got": 4
               },
               "needsConfirm": true,
-              "markNote": "红笔批改未识别，按计算判定"
+              "markNote": "红笔批改未识别，按计算判定",
+              "figure": "assets/questions/spec04-q05.jpg",
+              "figurePage": "assets/pages/IMG_2474.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.56467,
+                "y1": 0.98933
+              },
+              "figureSize": [
+                617,
+                637
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             }
           ],
           "summary": {
@@ -1715,7 +2225,24 @@
                 "full": 6,
                 "got": 6
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/spec06-q01.jpg",
+              "figurePage": "assets/pages/IMG_2475.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.18333,
+                "y1": 0.72933
+              },
+              "figureSize": [
+                514,
+                819
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec06-q02",
@@ -1754,7 +2281,24 @@
                 "got": 6
               },
               "needsConfirm": false,
-              "markNote": "(1)√、(2)×（写成 P=U²/R=0.4A 再 P=UI）、(3)①√ ②√"
+              "markNote": "(1)√、(2)×（写成 P=U²/R=0.4A 再 P=UI）、(3)①√ ②√",
+              "figure": "assets/questions/spec06-q02.jpg",
+              "figurePage": "assets/pages/IMG_2475.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.70933,
+                "y1": 0.90867
+              },
+              "figureSize": [
+                514,
+                299
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec06-q03",
@@ -1796,7 +2340,24 @@
                 "got": 6
               },
               "needsConfirm": false,
-              "markNote": "(1)判×（学生写“保温”，需看原卷核对）；(2)√；(3)R₂ 判×（学生求得 80.67Ω）；(4)√"
+              "markNote": "(1)判×（学生写“保温”，需看原卷核对）；(2)√；(3)R₂ 判×（学生求得 80.67Ω）；(4)√",
+              "figure": "assets/questions/spec06-q03.jpg",
+              "figurePage": "assets/pages/IMG_2475.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.29467,
+                "y1": 0.88933
+              },
+              "figureSize": [
+                617,
+                892
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec06-q04",
@@ -1836,7 +2397,24 @@
                 "got": 9
               },
               "needsConfirm": false,
-              "markNote": "(1)(2)(3)(4)√；(5)红笔√但按计算 P高应为 12W、Q₂=180J，学生写 10W/420J，需复核"
+              "markNote": "(1)(2)(3)(4)√；(5)红笔√但按计算 P高应为 12W、Q₂=180J，学生写 10W/420J，需复核",
+              "figure": "assets/questions/spec06-q04.jpg",
+              "figurePage": "assets/pages/IMG_2476.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.50933,
+                "y1": 0.80733
+              },
+              "figureSize": [
+                514,
+                447
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-spec06-q05",
@@ -1873,7 +2451,24 @@
                 "got": 4
               },
               "needsConfirm": false,
-              "markNote": "(1)√（作图）、(2)①√、②未作答"
+              "markNote": "(1)√（作图）、(2)①√、②未作答",
+              "figure": "assets/questions/spec06-q05.jpg",
+              "figurePage": "assets/pages/IMG_2476.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.39467,
+                "y1": 0.772
+              },
+              "figureSize": [
+                617,
+                566
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             }
           ],
           "summary": {
@@ -2046,7 +2641,24 @@
                 "full": 4,
                 "got": 4
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/review18-q01.jpg",
+              "figurePage": "assets/pages/IMG_2477.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.17867,
+                "y1": 0.31067
+              },
+              "figureSize": [
+                514,
+                198
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-review18-q02",
@@ -2083,7 +2695,24 @@
                 "full": 4,
                 "got": 0
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/review18-q02.jpg",
+              "figurePage": "assets/pages/IMG_2477.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.29067,
+                "y1": 0.424
+              },
+              "figureSize": [
+                514,
+                200
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-review18-q03",
@@ -2122,7 +2751,24 @@
                 "got": 0
               },
               "needsConfirm": true,
-              "markNote": "学生填 6V/1.5A/2V；红笔批改未识别，电路图未读出，答案待核对"
+              "markNote": "学生填 6V/1.5A/2V；红笔批改未识别，电路图未读出，答案待核对",
+              "figure": "assets/questions/review18-q03.jpg",
+              "figurePage": "assets/pages/IMG_2477.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.404,
+                "y1": 0.642
+              },
+              "figureSize": [
+                514,
+                357
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-review18-q04",
@@ -2163,7 +2809,24 @@
                 "got": 6
               },
               "needsConfirm": true,
-              "markNote": "(2)学生得 R₁=150Ω（漏减 R₂）；(3)(4)正确"
+              "markNote": "(2)学生得 R₁=150Ω（漏减 R₂）；(3)(4)正确",
+              "figure": "assets/questions/review18-q04.jpg",
+              "figurePage": "assets/pages/IMG_2477.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.622,
+                "y1": 0.872
+              },
+              "figureSize": [
+                514,
+                375
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-review18-q05",
@@ -2202,7 +2865,24 @@
                 "got": 2
               },
               "needsConfirm": true,
-              "markNote": "时间填 99s（错），电流 5A（对）"
+              "markNote": "时间填 99s（错），电流 5A（对）",
+              "figure": "assets/questions/review18-q05.jpg",
+              "figurePage": "assets/pages/IMG_2477.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.57733,
+                "y1": 0.734
+              },
+              "figureSize": [
+                617,
+                235
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-review18-q06",
@@ -2241,7 +2921,24 @@
                 "got": 3
               },
               "needsConfirm": true,
-              "markNote": "“粗”正确，理由只写到 P=UI 与温度过高，未点出 Q=I²Rt 与电阻关系"
+              "markNote": "“粗”正确，理由只写到 P=UI 与温度过高，未点出 Q=I²Rt 与电阻关系",
+              "figure": "assets/questions/review18-q06.jpg",
+              "figurePage": "assets/pages/IMG_2477.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.714,
+                "y1": 0.92733
+              },
+              "figureSize": [
+                617,
+                320
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-review18-q07",
@@ -2281,7 +2978,24 @@
                 "full": 3,
                 "got": 3
               },
-              "needsConfirm": false
+              "needsConfirm": false,
+              "figure": "assets/questions/review18-q07.jpg",
+              "figurePage": "assets/pages/IMG_2478.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.09267,
+                "y1": 0.276
+              },
+              "figureSize": [
+                514,
+                275
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-review18-q08",
@@ -2320,7 +3034,24 @@
                 "got": 4
               },
               "needsConfirm": true,
-              "markNote": "(1)只写到 3.6×10⁶/250 未完成，(3)写成“一起用电流大不安全”，未答全"
+              "markNote": "(1)只写到 3.6×10⁶/250 未完成，(3)写成“一起用电流大不安全”，未答全",
+              "figure": "assets/questions/review18-q08.jpg",
+              "figurePage": "assets/pages/IMG_2478.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.256,
+                "y1": 0.85333
+              },
+              "figureSize": [
+                514,
+                896
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-review18-q09",
@@ -2358,7 +3089,24 @@
                 "got": 0
               },
               "needsConfirm": true,
-              "markNote": "整题未作答（红笔未见批改）"
+              "markNote": "整题未作答（红笔未见批改）",
+              "figure": "assets/questions/review18-q09.jpg",
+              "figurePage": "assets/pages/IMG_2478.jpg",
+              "figureCol": "左",
+              "figureBox": {
+                "x0": 0.0,
+                "x1": 0.45689,
+                "y0": 0.83333,
+                "y1": 0.88933
+              },
+              "figureSize": [
+                514,
+                84
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             },
             {
               "questionId": "physics-2026-12-12-review18-q10",
@@ -2396,7 +3144,24 @@
                 "got": 0
               },
               "needsConfirm": true,
-              "markNote": "未作答或批改未识别"
+              "markNote": "未作答或批改未识别",
+              "figure": "assets/questions/review18-q10.jpg",
+              "figurePage": "assets/pages/IMG_2478.jpg",
+              "figureCol": "右",
+              "figureBox": {
+                "x0": 0.45156,
+                "x1": 1.0,
+                "y0": 0.584,
+                "y1": 0.92467
+              },
+              "figureSize": [
+                617,
+                511
+              ],
+              "figurePageSize": [
+                1125,
+                1500
+              ]
             }
           ],
           "summary": {

@@ -9,6 +9,27 @@
 
   /* ------------------------------------------------------------- 常量表 */
 
+  /* 单题原卷裁剪图：从原卷页图精确裁出本题区域，贴在题干下方 */
+  function qFigure(q, small) {
+    if (!q || !q.figurePage || !q.figureBox || !q.figureSize) return '';
+    var b = q.figureBox, sz = q.figureSize;
+    var w = b.x1 - b.x0, h = b.y1 - b.y0;
+    if (!(w > 0) || !(h > 0)) return '';
+    var sx = 100 / w, sy = 100 / h;
+    var px = -b.x0 * sx / (100 - sx) * 100;
+    var py = -b.y0 * sy / (100 - sy) * 100;
+    var style = 'aspect-ratio:' + sz[0] + '/' + sz[1] +
+      ';background-image:url(' + esc(q.figurePage) + ')' +
+      ';background-size:' + sx.toFixed(2) + '% ' + sy.toFixed(2) + '%' +
+      ';background-position:' + px.toFixed(2) + '% ' + py.toFixed(2) + '%';
+    var cap = small ? '' : '<figcaption>' +
+      (q.figureCol ? q.figureCol + '栏' : '') + '原卷扫描 · 点击看整页</figcaption>';
+    return '<figure class="q-figure' + (small ? ' is-small' : '') + '">' +
+      '<a class="q-crop" style="' + style + '" href="' + esc(q.figurePage) +
+      '" target="_blank" rel="noopener" aria-label="第 ' + esc(q.no || '') + ' 题原卷扫描"></a>' +
+      cap + '</figure>';
+  }
+
   var STATUSES = ['未做', '原始正确', '原始错误', '改错正确', '改错仍错', '部分正确', '待确认'];
 
   var STATUS_WEIGHT = {
@@ -538,6 +559,7 @@
       '</div>' +
       '<div class="q-body">' +
         '<p class="q-stem">' + esc(stem) + '</p>' +
+        qFigure(q, true) +
         '<div class="err-tags">' + causes + '</div>' +
         '<div class="q-foot" style="padding:12px 0 0;border-top:0">' +
           '<span>掌握度 ' + masteryBars(q.mastery) + '</span>' +
@@ -834,6 +856,7 @@
       '</div>' +
       '<div class="q-body">' +
         '<p class="q-stem">' + esc(q.stem) + '</p>' +
+        qFigure(q) +
         options +
         '<div class="answer-grid">' +
           answerCell('我的原答', q.myAnswer, '未作答') +
